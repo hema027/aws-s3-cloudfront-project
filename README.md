@@ -7,7 +7,9 @@
 A production-grade AWS infrastructure for serving and managing product images using a private S3 bucket, CloudFront CDN, Lambda-based malware scanning, and S3 Object Lambda for on-demand image transformations — all provisioned with Terraform.
 
 ---
-
+<p align="center">
+  <img src="aws_s3_cloudfront_architecture (1).svg" alt="AWS S3 + CloudFront + Lambda Architecture" width="800"/>
+</p>
 
 
 ## Architecture
