@@ -12,6 +12,10 @@ A production-grade AWS infrastructure for serving and managing product images us
 </p>
 
 
+DRIVE LINK:
+
+https://docs.google.com/document/d/1031e4yItQNn08D5csQlfwvHo-yip6tZM/edit?usp=sharing&ouid=106820311368980724715&rtpof=true&sd=true
+
 ## Architecture
 
 ```
